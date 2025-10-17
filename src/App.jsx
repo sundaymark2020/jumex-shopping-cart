@@ -2,12 +2,12 @@ import benz from "./Images/benz.avif";
 import black from "./Images/black.avif";
 import opensystem from "./Images/opensystem.avif";
 import stand from "./Images/stand.avif";
-import belt from "./images/belt.jpg";
+import belt from "./Images/belt.jpg";
 import frizer from "./Images/frizer.jpg";
 import shoe from "./Images/shoe.jpg";
 import snikers from "./Images/snikers.avif";
 import bed from "./Images/bed.webp";
-import cap from "./images/cap.jpg";
+import cap from "./Images/cap.jpg";
 import iron from "./Images/iron.jpg";
 import television from "./Images/television.jpg";
 
